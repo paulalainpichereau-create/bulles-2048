@@ -15,6 +15,7 @@ Jeu de fusion physique pour téléphone, en mode niveaux : lâche des bulles num
 - **Bonus de chaîne** : fusée verticale ou horizontale (×3), bombe (×5), arc-en-ciel (×7).
 - **Niveaux 🔥 Difficile et 💀 Très difficile** placés au hasard, avec une récompense plus grosse.
 - **Coffre du majordome** : 3 victoires de suite l'ouvrent (pièces + un booster en réserve).
+- **Réserve de boosters** : 2 de chaque au maximum, 2 utilisables par niveau ; la secousse s'obtient par une pub.
 - **Pièces et boutique** : boosters, « +5 lâchers » à la défaite, et styles à acheter (bulles, bocal, effet de fusion, fond).
 - **Défi du jour** : même partie pour tous, médailles bronze/argent/or.
 
